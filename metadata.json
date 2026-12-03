@@ -1,0 +1,6 @@
+{
+  "name": "Darkoum — Copropriété transparente au Maroc",
+  "description": "Application de gestion de copropriété reliant syndic, gardien, copropriétaires, locataires et prestataires : signalement 30s, suivi budgétaire multi-clés, détection de fuite SRM, bulletin de transparence et préparation AG (Loi 18-00 / 41.25).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
